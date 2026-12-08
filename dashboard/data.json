@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T00:24:27.248063+00:00",
-  "generator_git_sha": "2a87271",
+  "generated_at": "2026-12-08T22:16:52.194488+00:00",
+  "generator_git_sha": "7cc2185",
   "freshness": {"latest_run_date": "2026-12-08", "latest_run_timestamp": "2026-12-08T00:24:14.826230+00:00", "latest_run_status": "success", "latest_run_source": "live"},
   "todays_picks": {
     "date": "2026-12-08",
@@ -2186,7 +2186,8 @@
       {"date": "2026-12-02", "value": 2081790.0013066507, "source": "live"},
       {"date": "2026-12-03", "value": 2083566.8636088313, "source": "live"},
       {"date": "2026-12-04", "value": 2082727.9114205043, "source": "live"},
-      {"date": "2026-12-07", "value": 2109616.467950242, "source": "live"}
+      {"date": "2026-12-07", "value": 2109616.467950242, "source": "live"},
+      {"date": "2026-12-08", "value": 2116743.635994233, "source": "live"}
     ],
     "nifty50": [
       {"date": "2022-07-04", "value": 1000000.0, "source": "backtest"},
@@ -3277,7 +3278,8 @@
       {"date": "2026-12-01", "value": 1635154.9311339753, "source": "live"},
       {"date": "2026-12-02", "value": 1621056.7264522274, "source": "live"},
       {"date": "2026-12-03", "value": 1619699.0046127758, "source": "live"},
-      {"date": "2026-12-04", "value": 1622881.7818717738, "source": "live"}
+      {"date": "2026-12-04", "value": 1622881.7818717738, "source": "live"},
+      {"date": "2026-12-07", "value": 1636919.9201894396, "source": "live"}
     ]
   },
   "last_completed_window": {"window_start_rebalance_date": "2026-10-21", "window_end_rebalance_date": "2026-11-18", "kuri_return_pct": 5.84, "nifty50_return_pct": 10.59, "equal_weight_return_pct": 7.26},
