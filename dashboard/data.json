@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T01:22:43.088902+00:00",
-  "generator_git_sha": "07254ef",
+  "generated_at": "2026-12-11T04:16:10.755269+00:00",
+  "generator_git_sha": "ecde028",
   "freshness": {"latest_run_date": "2026-12-10", "latest_run_timestamp": "2026-12-10T01:22:28.387500+00:00", "latest_run_status": "success", "latest_run_source": "live"},
   "todays_picks": {
     "date": "2026-12-10",
@@ -20,7 +20,7 @@
       {"ticker": "BEL", "rank_at_entry": 10, "entry_date": "2026-11-18", "entry_price": 395.79998779296875, "current_mark": 420.54998779296875, "qty": 678.3371494020028, "mtm_value": 285274.6799005295}
     ]
   },
-  "timing": {"trading_days_since_rebalance": 12, "rebalance_freq_days": 20, "most_recent_rebalance_date": "2026-11-18", "next_rebalance_date": "2026-12-22", "next_rebalance_date_estimated": true},
+  "timing": {"trading_days_since_rebalance": 12, "rebalance_freq_days": 20, "most_recent_rebalance_date": "2026-11-18", "next_rebalance_date": "2026-12-23", "next_rebalance_date_estimated": true},
   "value_curve": {
     "live_start_date": "2026-05-19",
     "benchmarks_live_pending": false,
